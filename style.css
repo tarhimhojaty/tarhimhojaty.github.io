@@ -1,0 +1,28 @@
+body {background-color: #121212; color: #f3e9d2;}
+h1 {color: #c9a227; text-align: center; font-size: 42px; margin-top: 30px; text-shadow: 0 2px 10px rgba(201,162,39,0.4);}
+h2 {color: #c9a227; text-align: center;}
+button {background-color: #c9a227; color: #121212; font-size: 20px; padding: 12px 30px; border: none; border-radius: 10px; display: block; margin: 20px auto;}
+a {color: #c9a227; font-size: 22px; font-weight: bold; text-align: center; display: block; margin: 10px 0; text-decoration: none;}
+p {text-align: center; line-height: 2; font-size: 18px;}
+ul {list-style: none; text-align: center; padding: 0;}
+li {padding: 5px 0; font-size: 18px; line-height: 2;}
+button:hover {background-color: #e5b93d; cursor: pointer;}
+body {max-width: 700px; margin: 0 auto; padding: 0 20px 40px;}
+h2 {margin-top: 40px;}
+ul {background-color: #1e1e1e; border: 1px solid #c9a227; border-radius: 12px; padding: 20px 10px;}
+body {font-family: Tahoma, sans-serif;}
+ol {background-color: #1e1e1e; border: 1px solid #c9a227; border-radius: 12px; padding: 20px 10px; list-style-position: inside; text-align: center;}
+li{text-align: right;}
+.markazi li {text-align: center;}
+hr {border: none; border-top: 1px solid #c9a227; margin: 30px 0; opacity: 0.6;}
+footer {text-align: center; color: #999; margin-top: 40px; padding-top: 20px; border-top: 1px solid #333; font-size: 14px;}
+header {background-color: #1e1e1e; border: 1px solid #c9a227; border-radius: 12px; padding: 20px; margin-top: 20px;}
+ul,ol, header {box-shadow: 0 4px 25px rgba(201,162,39,0.35);}
+.whatsapp{background-color: #1faa55; color: #fff; padding: 10px 24px; border-radius: 10px; width: fit-content; margin: 10px auto;}
+.whatsapp:hover {background-color: #178a45;}
+strong {color: #c9a227; font-size: 19px;}
+.bale {background-color: #0096c7; color: #fff; padding: 10px 24px; border-radius: 10px; width: fit-content; margin: 10px auto;}
+.bale:hover {background-color: #0077a8;}
+.aparat {background-color: #e8365d; color: #fff; padding: 10px 24px; border-radius: 10px; width: fit-content; margin: 10px auto;}
+.aparat:hover {background-color: #b81c44;}
+.visit {text-align: center; font-size: 11px; color: #777; margin: 5px 0;}
