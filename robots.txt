@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap:https://tarhimhojaty.github.io/sitemap.xml
