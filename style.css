@@ -56,3 +56,4 @@ ul:hover,ol:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(201,162
 button{transition:transform .3s ease,box-shadow .3s ease;}
 button:hover{transform:scale(1.05);box-shadow:0 8px 25px rgba(201,162,39,.5);}
 img{border-radius:12px;}
+body{background:radial-gradient(circle at top,#1e1e1e,#121212 60%);}
