@@ -58,3 +58,4 @@ button:hover{transform:scale(1.05);box-shadow:0 8px 25px rgba(201,162,39,.5);}
 img{border-radius:12px;}
 body{background:radial-gradient(circle at top,#1e1e1e,#121212 60%);}
 html{scroll-behavior:smooth;}
+::selection{background:#c9a227;color:#121212;}
