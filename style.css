@@ -26,3 +26,17 @@ strong {color: #c9a227; font-size: 19px;}
 .aparat {background-color: #e8365d; color: #fff; padding: 10px 24px; border-radius: 10px; width: fit-content; margin: 10px auto;}
 .aparat:hover {background-color: #b81c44;}
 .visit {text-align: center; font-size: 11px; color: #777; margin: 5px 0;}
+.sticky-call {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #c9a227;
+    color: #121212;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 14px 10px;
+    z-index: 999;
+    box-shadow: 0 -3px 15px rgba(201,162,39,0.5);
+}
