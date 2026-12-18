@@ -53,3 +53,5 @@ ul:hover,ol:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(201,162
 @keyframes pulse{0%,100%{box-shadow:0 -3px 15px rgba(201,162,39,.5);}50%{box-shadow:0 -3px 30px rgba(201,162,39,.9);}}
 .whatsapp,.bale,.aparat{transition:transform .3s ease,box-shadow .3s ease;}
 .whatsapp:hover,.bale:hover,.aparat:hover{transform:scale(1.05);}
+button{transition:transform .3s ease,box-shadow ,3s ease;}
+button:hover{transform:scale(1.05);box-shadow:0 8px 25px rgba(201,162,39,.5);}
