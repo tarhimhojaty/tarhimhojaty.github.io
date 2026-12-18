@@ -68,5 +68,5 @@ li{transition:.3s;}
 li:hover{color:#e5b93d;}
 header{transition:.4s;}
 header:hover{transform:translateY(-3px);}
-.by-videq{position:fixed;top:0;left:0;width:40%;height:100%;object-fit:cover;z-index:-1;}
+.by-video{position:fixed;top:0;left:0;width:40%;height:100%;object-fit:cover;z-index:-1;}
 body{background-image:none;background-color:rgba(18,18,18,85);}
