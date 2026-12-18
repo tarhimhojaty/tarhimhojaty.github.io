@@ -49,3 +49,5 @@ img{transition:transform .4s ease,box-shadow .4s ease;}
 img:hover{transform:scale(1.03);box-shadow:0 10px 35px rgba(201,162,39,.5);}
 ul,ol{transition:transform .4s ease,box-shadow .4s ease;}
 ul:hover,ol:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(201,162,39,.45);}
+.sticky-call{animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 -3px 15px rgba(201,162,39,.5);}50%{box-shadow:0 -3px 30px rgba(201,162,39,.9);}}
