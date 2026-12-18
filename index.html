@@ -93,6 +93,12 @@
 <audio id="neyAudio" loop>
 <source src="ney.mp3.mp3" type="audio/mpeg">
 </audio>
-<button onclick="document.getElementById('neyAudio').play()">پخش نوای نی</button>
+<button onclick="playNey()">پخش نوای نی</button>
+<script>
+function playNey(){let a=document.getElementById(neyAudio');a.volume=0.35;if(a.paused)a.play();}
+Window.addEventListener('scroll',playNey);
+Window.addEventListener('touchstart',playNey);
+window.addEventListener('click',playNey);
+</script>
 </body>
 </html>
