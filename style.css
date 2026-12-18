@@ -48,4 +48,4 @@ h1{animation:glow 3s ease-in-out infinite;}
 img{transition:transform .4s ease,box-shadow .4s ease;}
 img:hover{transform:scale(1.03);box-shadow:0 10px 35px rgba(201,162,39,.5);}
 ul,ol{transition:transform .4s ease,box-shadow .4s ease;}
-ul:hover,ol:hover{transform:translateY(-4px)box-shadow:0 12px 35px rgba(201,162,39,.45);}
+ul:hover,ol:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(201,162,39,.45);}
