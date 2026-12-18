@@ -96,8 +96,8 @@
 <button onclick="playNey()">پخش نوای نی</button>
 <script>
 function playNey(){let a=document.getElementById('neyAudio');a.volume=0.35;if(a.paused)a.play();}
-window.addEventListener('wheel',playNey);
-window.addEventListener('touchstart',playNey);
+window.addEventListener('pointerdown',playNey);
+window.addEventListener('keydown',playNey);
 window.addEventListener('scroll',playNey);
 window.addEventListener('click',playNey);
 </script>
