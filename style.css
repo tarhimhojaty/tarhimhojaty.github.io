@@ -62,3 +62,5 @@ html{scroll-behavior:smooth;}
 ::-webkit-scrollbar{width:10px;}
 ::-webkit-scrollbar-track{background:#121212;}
 ::-webkit-scrollbar-thumb{background:#c9a227;border-radius:10px;}
+a{transition:.3s;}
+a:hover{text-shadow:0 0 12px rgb(201,162,39,.8);}
