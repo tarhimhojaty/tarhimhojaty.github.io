@@ -76,3 +76,4 @@ body{background-color:#000;}.markazi{display:grid;grid-template-columns:1fr 1fr 
 .packages{background:none;border:none;box-shadow:none;display:grid;gap:12px;}
 .packages li{background:#1e1e1e;border:1px solid #c9a227;border-radius:12px;padding:16px 12px;box-shadow:0 4px 20px rgba(201,162,39,.25);}
 .packages li:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(201,162,39,.45);}
+@media(max-width:600px){.bg-video{width:100%;opacity:.35;}}
