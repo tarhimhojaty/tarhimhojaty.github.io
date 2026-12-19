@@ -73,3 +73,6 @@ body{background-image:none;background-color:rgba(18,18,18,.85);}
 .bg-video{-webkit-mask-image:radial-gradient(ellipse at center,black 45%,transparent 75%);mask-image:radial-gradient(ellipse at center,black 45%,transparent 75%);}
 body{background-color:#000;}.markazi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
 .markazi li{border:1px solid #c9a227;border-radius:10px;padding:10px 5px;background:#1e1e1e;text-align:center;}
+.packages{background:none;border:none;box-shadow:none;display:grid;gap:12px;}
+.packages li{background:#1e1e1e;border:1px solid #c9a227;border-radius:12px;padding:16px 12px;box-shadow:0 4px 20px rgba(201,162,39,.25);}
+.packages li:hover{transform:translateY(-3px);box-shadow:0 10px rgba(201,162,39,.45);}
