@@ -17,7 +17,7 @@
     <link rel="canonical" href="https://naghmeparvaz.ir/">
     <title>قاری قرآن و مداح ترحیم با بیش از 10 سال سابقه در تهران ، کرج و قزوین</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="og-image.png">
+    <link rel="icon" type="image/png" href="favicon.png">
     <meta name="description" content="قاری قرآن و مداح ترحیم با بیش از 10 سال سابقه ، اجرای مراسم ختم با نی و دف ، تنبک ،  سنتور و کمانچه، تار، سه تار ، قره نی  در تهران کرج و قزوین ">
 <script type="application/ld+json"> 
 {
@@ -33,7 +33,7 @@
 </script>
 </head>
 <body>
-<video class="bg-video" autoplay muted loop playsinline>
+<video class="bg-video" autoplay muted loop playsinline preload="auto" poster="candle-poster.jpg" disablepictureinpicture>
 <source src="candle.mp4" type="video/mp4">
 </video>
 <header>
@@ -92,16 +92,25 @@
 
 <footer>تشریفات نغمه پرواز | تهران ، کرج و قزوین</footer>
 <a class="sticky-call" href="tel:09126769345">ثبت مجلس و تماس</a>
-<audio id="neyAudio" loop preload="auto">
-<source src="ney.mp3.mp3.mp3" type="audio/mpeg">
+<audio id="neyAudio" loop preload="auto" playsinline>
+<source src="ney.mp3" type="audio/mpeg">
 </audio>
-<button onclick="playNey()">پخش نوای نی</button>
+<button id="neyBtn" type="button">پخش نوای نی</button>
 <script>
-function playNey(){let a=document.getElementById('neyAudio');a.volume=0.35;if(a.paused)a.play().catch(function (){});}
-window.addEventListener('pointerdown',playNey);
-window.addEventListener('touchend',playNey);
-window.addEventListener('click',playNey);
-window.addEventListener('keydown',playNey);
+(function(){
+  var a=document.getElementById('neyAudio');
+  var started=false;
+  function startNey(){
+    if(started) return;
+    started=true;
+    a.volume=0.35;
+    var p=a.play();
+    if(p&&p.catch){p.catch(function(){started=false;});}
+  }
+  window.addEventListener('pointerdown',startNey,{passive:true});
+  window.addEventListener('touchend',startNey,{passive:true});
+  document.getElementById('neyBtn').addEventListener('click',startNey);
+})();
 </script>
 </body>
 </html>
