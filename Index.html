@@ -16,7 +16,7 @@
     <meta name="twitter:image" content="https://naghmeparvaz.ir/og-image.png">
     <link rel="canonical" href="https://naghmeparvaz.ir/">
     <title>قاری قرآن و مداح ترحیم با بیش از 10 سال سابقه در تهران ، کرج و قزوین</title>
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
     <link rel="icon" type="image/png" href="favicon.png">
     <meta name="description" content="قاری قرآن و مداح ترحیم با بیش از 10 سال سابقه ، اجرای مراسم ختم با نی و دف ، تنبک ،  سنتور و کمانچه، تار، سه تار ، قره نی  در تهران کرج و قزوین ">
 <script type="application/ld+json"> 
@@ -33,9 +33,7 @@
 </script>
 </head>
 <body>
-<video class="bg-video" autoplay muted loop playsinline preload="auto" poster="candle-poster.jpg" disablepictureinpicture>
-<source src="candle.mp4?v=3" type="video/mp4">
-</video>
+<img class="bg-video" src="candle-anim.webp?v=4" alt="" aria-hidden="true">
 <header>
 <h1>تشریفات نغمه پرواز</h1>
 <p>اجرای  مراسم مداحی مجالس ترحیم و ختم، مداح و قاری قرآن، خواننده عرفانی، سنتی و مذهبی با ساز و تجهیزات صوتی حرفه ای</p>
@@ -93,32 +91,22 @@
 <footer>تشریفات نغمه پرواز | تهران ، کرج و قزوین</footer>
 <a class="sticky-call" href="tel:09126769345">ثبت مجلس و تماس</a>
 <audio id="neyAudio" loop preload="auto" playsinline>
-<source src="ney.mp3?v=3" type="audio/mpeg">
+<source src="ney.mp3?v=4" type="audio/mpeg">
 </audio>
 <button id="neyBtn" type="button">پخش نوای نی</button>
 <script>
 (function(){
   var a=document.getElementById('neyAudio');
-  var v=document.querySelector('.bg-video');
   var started=false;
-  function playVideo(){
-    if(v && v.paused){ var vp=v.play(); if(vp&&vp.catch){vp.catch(function(){});} }
-  }
   function startNey(){
-    playVideo();
     if(started) return;
     started=true;
     a.volume=0.35;
-    var p=a.play();
-    if(p&&p.catch){p.catch(function(){started=false;});}
+    var pr=a.play();
+    if(pr && pr.catch){ pr.catch(function(){ started=false; }); }
   }
-  window.addEventListener('load',playVideo);
   window.addEventListener('pointerdown',startNey,{passive:true});
-  window.addEventListener('touchstart',startNey,{passive:true});
-  window.addEventListener('click',startNey);
-  window.addEventListener('keydown',startNey);
   document.getElementById('neyBtn').addEventListener('click',startNey);
-  setInterval(function(){ if(document.visibilityState==='visible') playVideo(); },3000);
 })();
 </script>
 </body>
